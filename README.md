@@ -4,9 +4,9 @@
 
 **18 · Florianópolis, SC, Brazil**
 
-CTO of [ACT Santa Catarina](https://actsantacatarina.com.br). Founder of Crispim Geospatial. Building with Claude, Cursor, Next.js, Supabase, and Vercel.
+CTO of [ACT Santa Catarina](https://actsantacatarina.com.br). Founder of Crispim Geospatial. Focused on full-stack TypeScript and Next.js, AI agents, and open-source Solana tooling.
 
-[Portfolio](https://cristian-crispim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/cristian-crispim/) · [Instagram](https://www.instagram.com/criistiancrispim/)
+[Portfolio](https://cristian-crispim.vercel.app) · [X](https://x.com/cristiancrisp34) · [LinkedIn](https://www.linkedin.com/in/cristian-crispim/) · [Instagram](https://www.instagram.com/criistiancrispim/)
 
 <br/>
 
@@ -22,11 +22,9 @@ Português: Cristian Crispim, 18 anos, Florianópolis (SC). CTO da ACT Santa Cat
 
 ## Now
 
-I am CTO of **ACT Santa Catarina** ([actsantacatarina.com.br](https://actsantacatarina.com.br)), an edtech with ~4,000 users and 150,000 visits since August 2026. I built it solo with Claude. The product code is private.
+I am CTO of **ACT Santa Catarina** ([actsantacatarina.com.br](https://actsantacatarina.com.br)), an edtech with 7,000+ users and 150,000 visits since August 2026. I built it solo with Claude. The product code is private.
 
 I am the founder of **Crispim Geospatial**, working on remote sensing and GIS. Those repositories stay private.
-
-I am an intern on the events team at **Founder Haus**, an AI and tech community in Florianópolis.
 
 ## Featured
 
